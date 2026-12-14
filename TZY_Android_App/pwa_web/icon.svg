@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="112" fill="#080a0e"/>
+  <rect x="32" y="32" width="448" height="448" rx="88" fill="none" stroke="#ff6a22" stroke-width="16" stroke-opacity="0.45"/>
+  <path d="M128 310 L196 196 L256 266 L316 176 L384 310" fill="none" stroke="#ff6a22" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="196" cy="196" r="18" fill="#f5f7fa"/>
+  <circle cx="316" cy="176" r="18" fill="#f5f7fa"/>
+  <text x="256" y="408" text-anchor="middle" fill="#f5f7fa" font-family="sans-serif" font-size="68" font-weight="800" letter-spacing="-2">TZY</text>
+</svg>
